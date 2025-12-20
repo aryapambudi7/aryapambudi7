@@ -7,5 +7,7 @@ I'm a Data Analyst & GIS enthusiast.
 - Dashboard: Power BI, Tableau
 
 ### 📂 Current Projects
-- Land Use Change Modelling
 - Customer Segmentation with RFM
+- Time Series Forecasting
+- Churn Prediction
+- House Price Prediction
